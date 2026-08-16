@@ -1,0 +1,47 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="SVT1.se@HD" group-title="01 🇸🇪 Svenska kanaler",01 SVT1
+https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLang=1&format=hls
+#EXTINF:-1 tvg-id="SVT2.se@HD" group-title="01 🇸🇪 Svenska kanaler",02 SVT2
+https://svt-live-channel.akamaized.net/l6/se/svt2/master-fmp4.m3u8?defaultSubLang=1&format=hls
+#EXTINF:-1 tvg-id="SVTBarnSVT24.se@HD" group-title="01 🇸🇪 Svenska kanaler",03 SVT Barn / SVT24
+https://svt-live-channel.akamaized.net/l6/se/svtb/master-fmp4.m3u8?defaultSubLang=1&format=hls
+#EXTINF:-1 tvg-id="Kunskapskanalen.se@HD" group-title="01 🇸🇪 Svenska kanaler",04 Kunskapskanalen
+https://svt-live-channel.akamaized.net/l6/se/svtk/master-fmp4.m3u8?defaultSubLang=1&format=hls
+#EXTINF:-1 tvg-id="ATGLive.se@SD" group-title="01 🇸🇪 Svenska kanaler",05 ATG Live
+https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8
+#EXTINF:-1 tvg-id="ViasatExplore.se@SD" group-title="01 🇸🇪 Svenska kanaler",06 Viasat Explore
+http://315e5a5d.ottrast.com/iptv/8XFKA8883W9M5K/12085/index.m3u8
+#EXTINF:-1 tvg-id="ViasatHistory.se@SD" group-title="01 🇸🇪 Svenska kanaler",07 Viasat History
+http://315e5a5d.ottrast.com/iptv/8XFKA8883W9M5K/12101/index.m3u8
+#EXTINF:-1 tvg-id="ViasatNature.se@SD" group-title="01 🇸🇪 Svenska kanaler",08 Viasat Nature
+http://315e5a5d.ottrast.com/iptv/8XFKA8883W9M5K/12084/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.uk@SD" group-title="02 🧒 Barn",01 Nickelodeon (English)
+http://tvsen7.aynascope.net/nicklodean/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.us@East" group-title="02 🧒 Barn",02 Disney Channel (English)
+http://212.5.144.156/disney/index.m3u8
+#EXTINF:-1 tvg-id="DisneyXD.us@East" group-title="02 🧒 Barn",03 Disney XD (English)
+http://23.237.104.106:8080/USA_DISNEY_XD/index.m3u8
+#EXTINF:-1 tvg-id="Nicktoons.us@East" group-title="02 🧒 Barn",04 Nicktoons (English)
+https://sra72yz.s.gy/NICKTOONS_US.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk@UKHD" group-title="03 📰 Nyheter & fakta",01 BBC News
+http://45.153.96.44:8001
+#EXTINF:-1 tvg-id="SkyNews.ie@HD" group-title="03 📰 Nyheter & fakta",02 Sky News
+https://xemzi.short.gy/1000018
+#EXTINF:-1 tvg-id="" group-title="03 📰 Nyheter & fakta",03 CNN Headlines International (English)
+https://jmp2.uk/plu-66337e365a402e00087eccaf.m3u8
+#EXTINF:-1 tvg-id="History.us@East" group-title="03 📰 Nyheter & fakta",04 History (English)
+http://40.160.24.53/HISTORY_CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.us@East" group-title="03 📰 Nyheter & fakta",05 National Geographic (English)
+http://40.160.24.53/NAT_GEO/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.us@East" group-title="03 📰 Nyheter & fakta",06 National Geographic Wild (English)
+http://40.160.24.53/NAT_GEO_WILD/index.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca@SD" group-title="03 📰 Nyheter & fakta",07 Love Nature (English)
+https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
+#EXTINF:-1 tvg-id="PlutoTVScience.us@US" group-title="03 📰 Nyheter & fakta",08 Science (Pluto TV, English)
+https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8
+#EXTINF:-1 tvg-id="CrimePlusInvestigation.us@SD" group-title="03 📰 Nyheter & fakta",09 Crime + Investigation (English)
+http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
+#EXTINF:-1 tvg-id="VSportGolf.se@SD" group-title="04 ⚽ Sport",01 V Sport Golf
+http://315e5a5d.ottrast.com/iptv/8XFKA8883W9M5K/12077/index.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSport.se@SE" group-title="04 ⚽ Sport",02 Pluto TV Sport Sverige
+https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8
