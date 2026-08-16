@@ -1,0 +1,1009 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oAtcxNZ.png" tvg-name=":Šport (1080p)" group-title="Sports",:Šport (1080p)
+http://88.212.15.27/live/test_rtvs_sport_hevc/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2JO5Y8c.png" tvg-name="4 Fun Kids (576i) [[Not 24/7]]" group-title="Kids",4 Fun Kids (576i) [[Not 24/7]]
+https://stream.4fun.tv:8889/hls/4fk_high/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/65a67dd13af63d0008257f17/ colorLogoPNG.png" tvg-name="90210" group-title="Series",90210
+https://jmp2.uk/plu-65a67dd13af63d0008257f17.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZhkZzLf.png" tvg-name="A Spor (1080p)" group-title="Sports",A Spor (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/U8cHMOt.png" tvg-name="ACI Sport TV (1080p)" group-title="Sports",ACI Sport TV (1080p)
+https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SVV5xHC.png" tvg-name="Adjarasport 1" group-title="Sports",Adjarasport 1
+https://live20.bozztv.com/dvrfl05/gin-adjara/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mEoDAf1.png" tvg-name="Adnkronos (720p)" group-title="News",Adnkronos (720p)
+https://5e73cf528f404.streamlock.net/GR_sport/livestream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" tvg-name="Africa 24 Sport (1080p)" group-title="News;Sports",Africa 24 Sport (1080p)
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vhMPYIW.png" tvg-name="Alfa Sport (1080p) [Not 24/7]" group-title="Sports",Alfa Sport (1080p) [Not 24/7]
+https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx
+#EXTINF:-1 tvg-logo="https://i.imgur.com/i2AP0hp.png" tvg-name="Ani (576p)" group-title="Kids",Ani (576p)
+http://46.32.176.50/anitv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pUpKznl.png" tvg-name="Anime Vision (1080p)" group-title="Animation",Anime Vision (1080p)
+https://d1ujfw1zyymzyd.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-a6fukwkbxmex8/live/fast-channel-animevision-64527ec0/fast-channel-animevision-64527ec0.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mTaiEE1.png" tvg-name="Anime Vision Classics (1080p)" group-title="Animation",Anime Vision Classics (1080p)
+https://d82pyvmcw2kdc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-swfivzrzwamaq/live/fast-channel-animevisionclassics-efc8dc6d/fast-channel-animevisionclassics-efc8dc6d.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AHaXlCh.png" tvg-name="Anime Zone TV (480p)" group-title="Animation",Anime Zone TV (480p)
+http://animezonetv.net/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bPWFXkL.png" tvg-name="ATG Live (720p)" group-title="Sports",ATG Live (720p)
+https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/656df599c0fc8800089c75ab/ colorLogoPNG.png" tvg-name="Avatar" group-title="Animation;Kids;Series",Avatar
+https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c09b48d6d97900076e91c5/ colorLogoPNG.png" tvg-name="Avatar" group-title="Animation;Kids;Series",Avatar
+https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4BDJ5FT.png" tvg-name="BabyTV Turkiye (1080p) [Geo-blocked]" group-title="Kids",BabyTV Turkiye (1080p) [Geo-blocked]
+https://saran-live.ercdn.net/babytv/index.m3u8
+#EXTINF:-1 tvg-logo="https://vote.rtrk.kz/img/balapan-logo.png" tvg-name="Balapan HD (1080p)" group-title="Kids",Balapan HD (1080p)
+https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://otv.server-img.lfstrm.tv/images/channel_logos/ logo_638108d82e47243302bc81f1.png" tvg-name="Balapan International (1080p)" group-title="Kids",Balapan International (1080p)
+https://live-3.otcnet.ru/Balapan/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/ Mr._Bean_Animated_Series_stacked_logo.png" tvg-name="Banijay Mr Bean Animé (1080p)" group-title="Animation;Kids",Banijay Mr Bean Animé (1080p)
+https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d8x7c8i.png" tvg-name="Barca TV" group-title="Sports",Barca TV
+https://live20.bozztv.com/dvrfl06/astv/astv-barca/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aH0PCPy.png" tvg-name="BBC Four/CBeebies (720p)" group-title="Animation;General;Kids",BBC Four/CBeebies (720p)
+http://193.46.58.239:8080/CbeebiesHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CGXC5fp.png" tvg-name="BBC Three/CBBC (720p)" group-title="Animation;Family;Kids",BBC Three/CBBC (720p)
+http://193.46.58.239:8080/CBBCHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://bejoy.kids/wp-content/uploads/2025/09/Logo_Bejoy.png" tvg-name="BeJoy.kids (1080p)" group-title="Kids",BeJoy.kids (1080p)
+https://stream.paroledivita.org/bejoy.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NJsRFud.png" tvg-name="Belarus-5 (1080p) [Not 24/7]" group-title="Sports",Belarus-5 (1080p) [Not 24/7]
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NJsRFud.png" tvg-name="Belarus-5 HD (1080p)" group-title="Sports",Belarus-5 HD (1080p)
+http://178.124.179.122:8080/BT5/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/ colorLogoPNG.png" tvg-name="Bob Esponja (720p)" group-title="Kids",Bob Esponja (720p)
+https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5ffc8c345822750007e167de/ colorLogoPNG.png" tvg-name="Bob l'éponge (720p)" group-title="Kids",Bob l'éponge (720p)
+https://jmp2.uk/plu-5ffc8c345822750007e167de.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63c6a27a4faf1c0007b48f7b/ colorLogoPNG.png" tvg-name="Boligkøb i blinde" group-title="Cooking;Lifestyle",Boligkøb i blinde
+https://jmp2.uk/plu-63c6a27a4faf1c0007b48f7b.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JcJ6fQ9.png" tvg-name="Bravo! Kids TV" group-title="Kids",Bravo! Kids TV
+https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/685029cda1e091e16ff57fc8/ colorLogoPNG_1750246109707.png" tvg-name="Brøndby TV" group-title="Sports",Brøndby TV
+https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63c6a7544faf1c0007b496d7/ colorLogoPNG.png" tvg-name="Buying Blind Denmark" group-title="Cooking;Lifestyle",Buying Blind Denmark
+https://jmp2.uk/plu-63c6a7544faf1c0007b496d7.m3u8
+#EXTINF:-1 tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/ artwork/bd356b80-79d9-46ff-9674-e69aaf10022f-width200-quality90.jpeg" tvg-name="Car City Adventures" group-title="Undefined",Car City Adventures
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883095
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4wmnx1W.png" tvg-name="Carousel (1080p)" group-title="Kids",Carousel (1080p)
+http://31.148.48.15/Karusel_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4wmnx1W.png" tvg-name="Carousel (720p)" group-title="Kids",Carousel (720p)
+http://185.37.150.46/Karusel/index.m3u8
+#EXTINF:-1 tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/ artwork/3227c06e-333b-4b1b-b657-3e3ab99ebd06-width200-quality90.jpeg" tvg-name="Cartoon Classics (576p)" group-title="Animation;Kids",Cartoon Classics (576p)
+http://5.188.159.128:8070/Cartoon_Network/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tk8G4CU.png" tvg-name="CBBC HD (720p) [Geo-blocked]" group-title="Kids",CBBC HD (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3mEdjuq.png" tvg-name="CBC Sport HD [Geo-blocked]" group-title="Sports",CBC Sport HD [Geo-blocked]
+https://mn-nl.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/ LIVECHANNEL/LIVETV_LIVETVCHANNEL_CBEEBIES/images/LOGO_HD/image.png" tvg-name="CBeebies HD (720p) [Geo-blocked]" group-title="Kids",CBeebies HD (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f8ed0f17564a300082b676a/ colorLogoPNG_1775048900088.png" tvg-name="Ciné by Pluto TV" group-title="Movies",Ciné by Pluto TV
+https://jmp2.uk/plu-5f8ed0f17564a300082b676a.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png" tvg-name="Clan (1080p)" group-title="Kids;Public",Clan (1080p)
+http://185.47.212.25:8080/Clan_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/ 7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png" tvg-name="ČT Sport (720p)" group-title="Sports",ČT Sport (720p)
+http://88.212.15.19/live/test_ctsport_25p/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/ %C4%8CT-D_logo.svg/960px-%C4%8CT-D_logo.svg.png" tvg-name="ČT:D/ČT art (1080p)" group-title="Kids",ČT:D/ČT art (1080p)
+http://88.212.15.19/live/ct_art_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GbBHtwD.png" tvg-name="Cufo" group-title="Kids",Cufo
+https://digitalb-live.morescreens.com/DAL_1_005/playlist.m3u8?application_id=backoffice1&application_installation_id=1&authority_instance_id=spectar-prd-digitalb&detected_delivery_method=hls&id=DAL_1_005&playlist_template=nginx&profile_id=1&ps=94d0066599d8f74d1c090e93ac4617b6491d3629d2e2d770870fcef1f7effa25b204aa53b3821da5e9e65bee8e94331bcae2cb344d0739ca3a938b4ef2051cc8&subscriber_id=1&token=142cda7d50870275a9ca7988ff001b32ab30709b&uuid=backoffice1&vh=7ab82e63aae8510c6b37ea16da502e54e441a5a1a88bce0c8ed63da99bce948d86253d64ae00424dda8b9c8b6e2cd0f6cd79d8b0a56e10759210cdf4f6761d11&video_id=12498
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png" tvg-name="DAZN Combat (684p)" group-title="Sports",DAZN Combat (684p)
+https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/ colorLogoPNG.png" tvg-name="DAZN Darts x Pluto TV" group-title="Sports",DAZN Darts x Pluto TV
+https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/64afe50c5dc16600087f3227/ colorLogoPNG.png" tvg-name="DAZN Heldinnen x Pluto TV" group-title="Sports",DAZN Heldinnen x Pluto TV
+https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/629a066860ef810008267b70/ solidLogoPNG.png?w=512" tvg-name="Detective Conan" group-title="Animation;Kids",Detective Conan
+https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/ colorLogoPNG.png?w=512" tvg-name="Detective Conan France (720p)" group-title="Animation;Kids",Detective Conan France (720p)
+https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/ 2022_Disney_Channel_logo.svg" tvg-name="Disney Channel" group-title="Kids",Disney Channel
+http://88.212.15.19/live/test_disney/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/ 2022_Disney_Channel_logo.svg" tvg-name="Disney Channel (1080p)" group-title="Kids",Disney Channel (1080p)
+http://151.80.18.177:86/Disney_Channel_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ e3/2024_Disney_Jr._Logo.svg" tvg-name="Disney Jr. (1080p)" group-title="Kids",Disney Jr. (1080p)
+http://151.80.18.177:86/Disney_Junior_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/disneyjr.png" tvg-name="Disney Jr. (1080p) [Geo-blocked]" group-title="Animation;Kids",Disney Jr. (1080p) [Geo-blocked]
+https://saran-live.ercdn.net/disneyjunior/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/ 3/36/2019_Disney_Junior_logo.svg" tvg-name="Disney Junior (576p)" group-title="Kids",Disney Junior (576p)
+https://bbb.exoadash.com/TVD1561/index.mpd
+#EXTINF:-1 tvg-logo="https://i.logos-download.com/114030/29915-s5120-904df224e4c030fefcc45adda448b6e8.png/DiviSport_Logo_2023-s5120.png" tvg-name="DiviSport (1080p)" group-title="Sports",DiviSport (1080p)
+http://stream.mcquack.net/457/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/82/ DR_Ramasjang_2020.svg/960px-DR_Ramasjang_2020.svg.png" tvg-name="DR Ramasjang (720p) [Geo-blocked]" group-title="Kids",DR Ramasjang (720p) [Geo-blocked]
+https://drlive03hls.akamaized.net/hls/live/2014190/drlive03/master.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/ colorLogoPNG.png" tvg-name="Drake & Josh" group-title="Kids",Drake & Josh
+https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gRFQ35W.png" tvg-name="ducktv (720p)" group-title="Kids",ducktv (720p)
+https://jmp2.uk/stvp-ESBC4700001GR
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gRFQ35W.png" tvg-name="ducktv HD" group-title="Kids",ducktv HD
+https://dash3.antik.sk/live/duck_tv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RFhxfOx.png" tvg-name="ducktv PLUS" group-title="Kids",ducktv PLUS
+https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bgQ6kz7.png" tvg-name="EDGEsport (480p)" group-title="Sports",EDGEsport (480p)
+https://streams.comclark.com/pknsd/edgesports/playlist.m3u8
+#EXTINF:-1 tvg-name="EKids (576p)" group-title="Kids",EKids (576p)
+http://78.108.244.134:8899/ekids
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QPpbRcZ.png" tvg-name="Equidia (1080p)" group-title="Sports",Equidia (1080p)
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EsczO2H.png" tvg-name="ERT Sports 1 (1080p)" group-title="Sports",ERT Sports 1 (1080p)
+http://hbbtvapp.ert.gr/stream.php/v/vid_ertsports_mpeg.2ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/b2SNQPi.png" tvg-name="ERT Sports 2 (1080p)" group-title="Sports",ERT Sports 2 (1080p)
+http://hbbtvapp.ert.gr/stream.php/v/vid_ertplay2_mpeg.2ts
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/ Esport3.svg/960px-Esport3.svg.png" tvg-name="Esport3 (1080p) [Geo-blocked]" group-title="Public;Sports",Esport3 (1080p) [Geo-blocked]
+https://directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/ Esport3.svg/960px-Esport3.svg.png" tvg-name="Esport3 (1080p) [Not 24/7]" group-title="Public;Sports",Esport3 (1080p) [Not 24/7]
+https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xNatV8K.png" tvg-name="Espreso TV (1080p)" group-title="News",Espreso TV (1080p)
+https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/fUjGHDa.png" tvg-name="ETV2 (720p)" group-title="Culture;Kids",ETV2 (720p)
+https://sb.err.ee/live/etv2.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63a1cab19ab2df0007bf1c8b/ colorLogoPNG.png" tvg-name="Everybody Hates Chris" group-title="Comedy",Everybody Hates Chris
+https://jmp2.uk/plu-63a1cab19ab2df0007bf1c8b.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63a1cab19ab2df0007bf1c8b/ colorLogoPNG.png" tvg-name="Everybody Hates Chris" group-title="Comedy",Everybody Hates Chris
+https://jmp2.uk/plu-697b5a6c9567bf7b5f71a350.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63a1cab19ab2df0007bf1c8b/ colorLogoPNG.png" tvg-name="Everybody Hates Chris" group-title="Comedy",Everybody Hates Chris
+https://jmp2.uk/plu-697b5be36dc3c71eb14d728a.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/ Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png" tvg-name="Extreme Sports Channel (576p)" group-title="Sports",Extreme Sports Channel (576p)
+http://46.32.176.50/extremesport/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/a9ZtP17.png" tvg-name="Fast&FunBox" group-title="Sports",Fast&FunBox
+https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qBVqtYd.png" tvg-name="FB TV" group-title="Sports",FB TV
+http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68ac5403de4a734954b5ab75/ colorLogoPNG_1756124331035.png" tvg-name="FCK Løvinderne" group-title="Sports",FCK Løvinderne
+https://jmp2.uk/plu-68ac5403de4a734954b5ab75.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/ FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-name="FIFA+ (720p)" group-title="Sports",FIFA+ (720p)
+https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/ FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-name="FIFA+ French (720p)" group-title="Sports",FIFA+ French (720p)
+https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/ FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-name="FIFA+ German (720p)" group-title="Sports",FIFA+ German (720p)
+https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/ FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-name="FIFA+ Italy (720p)" group-title="Sports",FIFA+ Italy (720p)
+https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/ FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-name="FIFA+ Portuguese (720p)" group-title="Sports",FIFA+ Portuguese (720p)
+https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/ FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-name="FIFA+ Spain (720p)" group-title="Sports",FIFA+ Spain (720p)
+https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xy9ZxVO.png" tvg-name="FIFA+ Women (720p)" group-title="Sports",FIFA+ Women (720p)
+https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qsLLyn4.png" tvg-name="Foot+" group-title="Sports",Foot+
+http://145.239.5.177/556a/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/ France_4_2018.svg/960px-France_4_2018.svg.png" tvg-name="France 4" group-title="Kids",France 4
+http://176.65.146.100:8047/play/a074/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/ France_4_2018.svg/960px-France_4_2018.svg.png" tvg-name="France 4 HD (1080p)" group-title="Kids",France 4 HD (1080p)
+https://sv1.data-stream.top/8c0a287e56a6e1843143904778be3775b4d3edd4fba4ffcc3f72638c7a71d4d4/hls/francetv4.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/I8mviBy.png" tvg-name="FUEL TV (1080p)" group-title="Sports",FUEL TV (1080p)
+https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tS7Ub7i.png" tvg-name="GLORY Kickboxing (720p)" group-title="Sports",GLORY Kickboxing (720p)
+https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" tvg-name="Golf Channel" group-title="Sports",Golf Channel
+https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZYNQuf1.png" tvg-name="Groovy TV (360p)" group-title="Movies",Groovy TV (360p)
+http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lbViDuC.png" tvg-name="Gulli Girl (720p)" group-title="Kids",Gulli Girl (720p)
+https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/69c290eeed1b1f1acb446dd8/ colorLogoPNG_1778675778733.png" tvg-name="Gustav & Linse på udebane" group-title="General",Gustav & Linse på udebane
+https://jmp2.uk/plu-69c290eeed1b1f1acb446dd8.m3u8
+#EXTINF:-1 tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/ artwork/13b0a6c7-4307-4c8d-9fc4-df2a4f8e8b38-hard-knocks-fighting-1602077398-width200-quality90.jpeg" tvg-name="Hard Knocks Fighting Championship" group-title="Undefined",Hard Knocks Fighting Championship
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nK4UUX4.png" tvg-name="Horse TV (720p)" group-title="Sports",Horse TV (720p)
+https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" tvg-name="HTSpor TV (1080p)" group-title="Sports",HTSpor TV (1080p)
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6537abf42cf1310008441686/ colorLogoPNG.png" tvg-name="Högspänning" group-title="Entertainment",Högspänning
+https://jmp2.uk/plu-6537abf42cf1310008441686.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5e8b580a233dc90007f0cb9d/ colorLogoPNG.png" tvg-name="iCarly" group-title="Kids",iCarly
+https://jmp2.uk/plu-5e8b580a233dc90007f0cb9d.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5e8b580a233dc90007f0cb9d/ colorLogoPNG.png" tvg-name="iCarly" group-title="Kids",iCarly
+https://jmp2.uk/plu-6181404ef48321000797bc41.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c0b9aab7facb0007913908/ colorLogoPNG.png" tvg-name="iCarly" group-title="Kids",iCarly
+https://jmp2.uk/plu-61c0b9aab7facb0007913908.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c0b9aab7facb0007913908/ colorLogoPNG.png" tvg-name="iCarly" group-title="Kids",iCarly
+https://jmp2.uk/plu-61c1d9b31a9c310008f8ee57.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c0b9aab7facb0007913908/ colorLogoPNG.png" tvg-name="iCarly" group-title="Kids",iCarly
+https://jmp2.uk/plu-61c185049e0bde0007820039.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5e8b580a233dc90007f0cb9d/ colorLogoPNG.png" tvg-name="iCarly TV" group-title="Kids",iCarly TV
+https://jmp2.uk/plu-5f8ecc7aa44d9c00081fca29.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pLv0T3D.png" tvg-name="Inazuma Eleven" group-title="Kids;Series",Inazuma Eleven
+https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/a40chFI.png" tvg-name="INTROUBLE (1080p)" group-title="Auto;Outdoor;Sports",INTROUBLE (1080p)
+https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.uc.assets.prezly.com/f12e798d-6da4-46e1-8ec5-e391d6762659/InWonder_portrait-purple.png" tvg-name="InWonder (1080p)" group-title="Science",InWonder (1080p)
+https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FBOJnfT.png" tvg-name="Iunior TV (1080p)" group-title="Kids",Iunior TV (1080p)
+https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8
+#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png" tvg-name="Japanim TV (1080p)" group-title="Animation;Kids",Japanim TV (1080p)
+https://foxkidstv.be:3369/stream/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ODhkYyx.png" tvg-name="JimJam Europe (720p)" group-title="Kids",JimJam Europe (720p)
+http://212.5.144.156:8080/jimjam/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/l4atkvs.png" tvg-name="K19" group-title="Sports",K19
+https://1853185335.rsc.cdn77.org/K192/tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qw7N3S2.png" tvg-name="Kanal 5 (360p)" group-title="General",Kanal 5 (360p)
+https://s2.teve.mk/tvstanici/2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Rgc66sv.png" tvg-name="KANAL 58 (720p) [Not 24/7]" group-title="General",KANAL 58 (720p) [Not 24/7]
+https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/K3PSHiT.png" tvg-name="Kapitan Fantastika (1080p)" group-title="Kids",Kapitan Fantastika (1080p)
+http://stream.mcquack.net/144/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RgdHdOV.png" tvg-name="KHL (720p)" group-title="Sports",KHL (720p)
+http://31.148.48.15/KHL_TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pwxT0ON.png" tvg-name="KHL Prime (1080p)" group-title="Sports",KHL Prime (1080p)
+http://stream.mcquack.net/178/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qJSvxE2.png" tvg-name="KidZone Max (1080p) [Geo-blocked]" group-title="Kids",KidZone Max (1080p) [Geo-blocked]
+https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/560706/index.mpd
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vZdNp5S.png" tvg-name="KiKA (1080p) [Not 24/7]" group-title="Kids",KiKA (1080p) [Not 24/7]
+https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vZdNp5S.png" tvg-name="KiKA HD" group-title="Kids",KiKA HD
+https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/M1Ee79b.png" tvg-name="Kozoom TV (1080p)" group-title="Sports",Kozoom TV (1080p)
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/ Kunskapskanalen_2017.svg/960px-Kunskapskanalen_2017.svg.png" tvg-name="Kunskapskanalen (1080p) [Geo-blocked]" group-title="Education",Kunskapskanalen (1080p) [Geo-blocked]
+https://svt-live-channel.akamaized.net/l6/se/svtk/master-fmp4.m3u8?defaultSubLang=1&format=hls
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SRX6EPY.png" tvg-name="Kuriakos Kids (1080p)" group-title="Animation;Kids;Religious",Kuriakos Kids (1080p)
+https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CNhqVHd.png" tvg-name="Lale" group-title="Kids",Lale
+https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61373f1a12dd9f00077dcd6f/ colorLogoPNG.png" tvg-name="Las Tortugas Ninja (720p)" group-title="Kids",Las Tortugas Ninja (720p)
+https://jmp2.uk/plu-61373f1a12dd9f00077dcd6f.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Hf122ZD.png" tvg-name="Liceum TV (576p)" group-title="Culture;Education",Liceum TV (576p)
+http://193.225.32.62:8890/live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h1XhGkz.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/67/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/csv6YsL" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/33/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/ztOmQ7P" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/48/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/ 3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/18/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5zMxDYq.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/79/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/ 3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/36/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eOybZMU.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/47/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Fx1n84p.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/5/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6PEevOM.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/2/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NsFTG7u.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/59/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bB0HZDu.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/31/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/ Sky_Sport_Basket_-_Logo_2025.svg/960px-Sky_Sport_Basket_-_Logo_2025.svg.png" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/9/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/ Sky_Sport_F1_-_Logo_2020.svg/960px-Sky_Sport_F1_-_Logo_2020.svg.png" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/8/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/kQ6cVNx.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/6/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/ 512/512/skychb1302.png" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/10/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/ 512/512/skychb1301.png" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/19/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/ 512/512/skychb1314.png" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/38/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/ 512/512/skychb1333.png" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/12/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NDbWxqF.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/15/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/76Zzs5R.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/57/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Jop3Vip.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"" group-title="Sports",like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Sports"
+https://7nyaler.streamhostingcdn.top/stream/24/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/0/0f/TV100_logo.png/ 960px-TV100_logo.png" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Undefined"" group-title="Undefined",like Gecko) Chrome/ 120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="Undefined"
+https://7nyaler.streamhostingcdn.top/stream/46/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/ K%C3%B6ly%C3%B6kklub_II.svg/1920px-K%C3%B6ly%C3%B6kklub_II.svg.png" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids"" group-title="Kids",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids"
+http://88.212.15.19/live/kolyokklub_atk/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WWOlm1x.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36" group-title="Kids"" group-title="Kids",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids"
+http://88.212.15.19/live/minimax_hun/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/ Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids"" group-title="Kids",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids"
+http://88.212.15.19/live/nick_junior_hun/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36" group-title="Kids"" group-title="Kids",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids"
+http://88.212.15.19/live/test_nickelodeon_hevc_25p/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/ Nicktoons_UK_Logo_2014.png" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids"" group-title="Kids",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Kids"
+http://88.212.15.19/live/nicktoons_hungary/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 120.0.0.0 Safari/537.36" group-title="Sports"
+http://88.212.15.19/live/sport1_hun/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UxflVoU.png" tvg-name="like Gecko) Chrome/ 120.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 120.0.0.0 Safari/537.36" group-title="Sports"
+http://88.212.15.19/live/sport2_hun/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-name="like Gecko) Chrome/ 124.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 124.0.0.0 Safari/537.36" group-title="Sports"
+http://88.212.15.19/live/test_sport1_25p/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UxflVoU.png" tvg-name="like Gecko) Chrome/ 124.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 124.0.0.0 Safari/537.36" group-title="Sports"
+http://88.212.15.19/live/test_sport_2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aOa73uT.png" tvg-name="like Gecko) Chrome/ 130.0.0.0 Safari/537.36" group-title="Kids"" group-title="Kids",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Kids"
+http://88.212.15.19/live/disney_channel_hun/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/y6SWpsX.png" tvg-name="like Gecko) Chrome/ 130.0.0.0 Safari/537.36" group-title="Kids"" group-title="Kids",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Kids"
+http://stream.mcquack.net/167/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/fXs8f6a.png" tvg-name="like Gecko) Chrome/ 130.0.0.0 Safari/537.36" group-title="Kids"" group-title="Kids",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Kids"
+http://88.212.15.19/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DrHsNin.png" tvg-name="like Gecko) Chrome/ 130.0.0.0 Safari/537.36" group-title="Kids"" group-title="Kids",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Kids"
+http://158.101.222.193:88/georgia_play.php?id=nikijunior
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9bPhStm.png" tvg-name="like Gecko) Chrome/ 130.0.0.0 Safari/537.36" group-title="Kids"" group-title="Kids",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Kids"
+http://stream.mcquack.net/339/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Zltlezm.png" tvg-name="like Gecko) Chrome/ 130.0.0.0 Safari/537.36" group-title="Kids"" group-title="Kids",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Kids"
+http://88.212.15.19/live/tv2_kids/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8ANUZAu.png" tvg-name="like Gecko) Chrome/ 130.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 130.0.0.0 Safari/537.36" group-title="Sports"
+http://158.101.222.193:88/georgia_play.php?id=setanta_georgia
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NOBACb6.png" tvg-name="like Gecko) Chrome/ 130.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 130.0.0.0 Safari/537.36" group-title="Sports"
+http://158.101.222.193:88/georgia_play.php?id=setanta_sports_plus_georgia
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pbk8c4x.png" tvg-name="like Gecko) Chrome/ 130.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 130.0.0.0 Safari/537.36" group-title="Sports"
+http://88.212.15.19/live/spiler1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1e0VsVH.png" tvg-name="like Gecko) Chrome/ 130.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 130.0.0.0 Safari/537.36" group-title="Sports"
+http://88.212.15.19/live/spiler2/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Sport5UA.jpg" tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Sports"
+http://stream.mcquack.net/212/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UxrAiAe.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Kids"" group-title="Kids",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Kids"
+http://213.91.179.28:8000/play/a059
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/ 2022_Disney_Channel_logo.svg" tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Kids"" group-title="Kids",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Kids"
+http://86.87.15.10:8004/play/a02g/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/kqYssbW.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Kids"" group-title="Kids",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Kids"
+http://99.27.51.147:8080/Gulli/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Kids"" group-title="Kids",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Kids"
+http://213.91.179.28:8000/play/a056
+#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Kids"" group-title="Kids",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Kids"
+http://213.91.179.28:8000/play/a06e
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5abTrJU.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaFight/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RJrJGbW.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaSport1BH/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RJrJGbW.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/AS1HRHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RJrJGbW.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaSport1HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2qf67zW.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+http://88.212.15.19/live/test_arenasport/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/csv6YsL.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaPremium1HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aqlECBj.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaSport2BH/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aqlECBj.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/AS2HRHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aqlECBj.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaSport2HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Yq3Jf19.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+http://88.212.15.19/live/test_arenasport_dva/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ztOmQ7P.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaPremium2HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3r3burN.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaSport3BH/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3r3burN.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/AS3HRHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3r3burN.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaSport3HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gpqemLf.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaPremium3HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h1XhGkz.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/AS4HRHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h1XhGkz.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaSport4HD/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/SK1SRHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/036qMgu.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/AS5HRHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/036qMgu.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaSport5HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/036qMgu.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaSport5BH/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/SK2SRHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Z5PE4vx.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/AS6HRHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Z5PE4vx.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaSport6HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0fgvOrR.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/AS7HRHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0fgvOrR.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaSport7HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Wk9dr78.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/AS8HRHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Wk9dr78.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaSport8HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/riMTqTu.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/AS9HRHD/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaSport9HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oMiS7D3.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/AS10HRHD/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaSport10HD/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/SK3SRHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gpqemLf.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/ArenaPremium3BH/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Sports"
+https://nl1.nghk.ai/SK4SRHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mRsnztA.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+https://webtvstream.bhtelecom.ba/fightbox.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7IxXX6f.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+http://213.91.179.28:8000/play/a05n
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/ Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+http://86.87.15.10:8004/play/a02d/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/ Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.3" group-title="Sports"
+http://86.87.15.10:8004/play/a02b/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/64/ Canal%2BSport_360.png" tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports"
+https://futbol9865.ultratv13.workers.dev/deportivo111/14.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HD2XaeS.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://znty.dyndns.org:5010/hls/eleven5.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ymxmyyG.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://stream.mcquack.net/396/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ixSj4H7.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://stream.mcquack.net/485/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0eZa0qh.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://stream.mcquack.net/416/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/33m1wPN.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://213.91.179.28:8000/play/a0at
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eGiGgZ2.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://213.91.179.28:8000/play/a0ar
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zlJK7ca.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://stream.mcquack.net/234/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ouHunnK.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://stream.mcquack.net/235/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gHAP4p0.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://stream.mcquack.net/390/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Zjb8awW.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://stream.mcquack.net/391/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aBY7QK4.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://stream.mcquack.net/461/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vk0j1mY.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://stream.mcquack.net/392/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qkvavfH.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://stream.mcquack.net/393/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xW6oGIx.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://stream.mcquack.net/394/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YWic36u.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://znty.dyndns.org:5010/hls/stv1.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0jSR6yG.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://znty.dyndns.org:5010/hls/stv2.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4w4vuad.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://znty.dyndns.org:5010/hls/stv5.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qmlQkyI.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://zntx.dyndns.org:8085/hls/stv6.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2HmCAm5.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://zntx.dyndns.org:8085/hls/stv7.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/R5FZEW6.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://znty.dyndns.org:5010/hls/sportv+.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/16IhU0M.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36" group-title="Sports"
+http://stream.mcquack.net/444/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0ohnpql.png" tvg-name="like Gecko) Chrome/ 149.0.0.0 Safari/537.36x" group-title="Sports"" group-title="Sports",like Gecko) Chrome/ 149.0.0.0 Safari/537.36x" group-title="Sports"
+http://213.91.179.28:8000/play/a0as
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Waf1SOq.png" tvg-name="like Gecko) Chrome/ 83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="General"" group-title="General",like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="General"
+https://liveingesta318.cdnmedia.tv/tvetvlive/smil:rtmp01.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Kr3U3Ub.png" tvg-name="Logos TV Kids (720p) [Not 24/7]" group-title="Kids;Religious",Logos TV Kids (720p) [Not 24/7]
+https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IGajR6G.png" tvg-name="Lóverseny közvetítés (420p)" group-title="Sports",Lóverseny közvetítés (420p)
+http://87.229.103.60:1935/liverelay/loverseny2.sdp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Dw4u9wT.png" tvg-name="LOZ (Lokale Omroep Zeewolde) (720p)" group-title="General",LOZ (Lokale Omroep Zeewolde) (720p)
+https://5e2b3e3114872.streamlock.net:1443/lozlive/smil:lozlive/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/ LRT_Plius_Logo_2022.svg/960px-LRT_Plius_Logo_2022.svg.png" tvg-name="LRT Plius (1080p)" group-title="Culture;Sports",LRT Plius (1080p)
+http://stream.mcquack.net/353/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c1e0f1d6d97900076ea16f/ colorLogoPNG.png" tvg-name="Luksusfellen Sverige" group-title="Series",Luksusfellen Sverige
+https://jmp2.uk/plu-61c1e0f1d6d97900076ea16f.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SbKkpuH.png" tvg-name="M-Net Kids (720p)" group-title="Kids",M-Net Kids (720p)
+http://ares.mnet.mk/hls/mnet-kids.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7k8ar1Z.png" tvg-name="M-Net Sport (720p)" group-title="Sports",M-Net Sport (720p)
+http://ares.mnet.mk/hls/mnet-sport.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TQ4uJZk.png" tvg-name="M4 Sport" group-title="Sports",M4 Sport
+http://88.212.15.19/live/m4_hun/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/47X44DD.png" tvg-name="MadeinBO TV (1080p)" group-title="Sports",MadeinBO TV (1080p)
+https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/ Maincast_%28HD_Logo%29_2024.png" tvg-name="Maincast Cybersport (1080p)" group-title="Sports",Maincast Cybersport (1080p)
+http://stream.mcquack.net/487/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/ Maincast_%28HD_Logo%29_2024.png" tvg-name="Maincast Sport (1080p)" group-title="Sports",Maincast Sport (1080p)
+http://stream.mcquack.net/490/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/kmMIjjf.png" tvg-name="Mama (576p)" group-title="Kids",Mama (576p)
+http://stream.mcquack.net/79/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DogOkA4.png" tvg-name="Match! Boets (576p)" group-title="Sports",Match! Boets (576p)
+http://stream.mcquack.net/112/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/X02s2UE.png" tvg-name="Match! Strana (720p)" group-title="Sports",Match! Strana (720p)
+http://31.148.48.15/Match_Strana/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg" tvg-name="Match! Ultra (720p)" group-title="Sports",Match! Ultra (720p)
+http://stream.mcquack.net/169/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VCywMTv.png" tvg-name="Minika Cocuk (720p)" group-title="Kids",Minika Cocuk (720p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qIoipDq.png" tvg-name="Minika Go (720p)" group-title="Kids",Minika Go (720p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WWOlm1x.png" tvg-name="Minimax (576p) (576p)" group-title="Kids",Minimax (576p) (576p)
+http://88.212.15.19/live/test_minimax/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QhdxNsB.png" tvg-name="MMA TV.com (1080p)" group-title="Sports",MMA TV.com (1080p)
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/ 23824964-562b-4498-9eaa-d6262cb7e0c3/ Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" tvg-name="Monster Jam (720p)" group-title="Outdoor;Sports",Monster Jam (720p)
+https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/99h8F1y.jpeg" tvg-name="Monte Carlo Digital Television (1080p)" group-title="Lifestyle",Monte Carlo Digital Television (1080p)
+https://fl718492-exthls-p1.flovp.com/fl718492/live/live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vZHtxQb.png" tvg-name="Moonbug Kids (1080p)" group-title="Kids",Moonbug Kids (1080p)
+https://moonbug-rokuus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SLrjImc.png" tvg-name="More Than Sports TV (1080p)" group-title="Sports",More Than Sports TV (1080p)
+https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2yv6y0n3qsl5c.cloudfront.net/MBEANP/MrBeanLiveAction-LG_LOGO_800x200.png" tvg-name="Mr Bean Live Action (1080p)" group-title="Comedy;Kids",Mr Bean Live Action (1080p)
+https://amg00627-amg00627c39-samsung-gb-5569.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/ Mr._Bean_Animated_Series_stacked_logo.png" tvg-name="Mr. Bean Animated (1080p)" group-title="Animation;Kids",Mr. Bean Animated (1080p)
+https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/ Mr._Bean_Animated_Series_stacked_logo.png" tvg-name="Mr. Bean Anime Italy (1080p)" group-title="Animation;Kids",Mr. Bean Anime Italy (1080p)
+https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/ Mr._Bean_Animated_Series_stacked_logo.png" tvg-name="Mr. Bean Anime Spain (1080p)" group-title="Animation;Kids",Mr. Bean Anime Spain (1080p)
+https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/627d3176d7dfa500077042f1/ colorLogoPNG.png" tvg-name="MTV Geordies" group-title="Entertainment",MTV Geordies
+https://jmp2.uk/plu-627d3176d7dfa500077042f1.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1aadf373bed3000794d1d7/ colorLogoPNG.png" tvg-name="MTV Originals" group-title="Entertainment",MTV Originals
+https://jmp2.uk/plu-5f1aadf373bed3000794d1d7.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SYt6BZP.png" tvg-name="Mult i muzyka (576p)" group-title="Kids",Mult i muzyka (576p)
+http://hls127.freeott.top:8080/Mult_Muzika/video.m3u8
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/ 512/512/skychb1834.png" tvg-name="MUTV (720p)" group-title="Sports",MUTV (720p)
+https://bcovlive-a.akamaihd.net/r2d2c4ca5bf57456fb1d16255c1a535c8/eu-west-1/6058004203001/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2ByDyzL.png" tvg-name="Nautical Channel (720p)" group-title="Sports",Nautical Channel (720p)
+https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/2e3bf0d9-3ca6-4f65-b1d4-f180ef725d96/NewsWorld_logo_dark_-_Angela_Chan.png" tvg-name="NewsWorld (1080p)" group-title="News",NewsWorld (1080p)
+https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/ Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-name="Nick Jr. (576p)" group-title="Kids",Nick Jr. (576p)
+http://stream.mcquack.net/220/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/ colorLogoPNG_1748329104247.png" tvg-name="Nick Jr. Club (720p)" group-title="Kids",Nick Jr. Club (720p)
+https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-name="Nickelodeon" group-title="Kids",Nickelodeon
+https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/ Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" tvg-name="Nickelodeon (1080p)" group-title="Kids",Nickelodeon (1080p)
+http://176.61.157.250/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/w8iE8dV.png" tvg-name="Nickelodeon (576p)" group-title="Kids",Nickelodeon (576p)
+http://stream.mcquack.net/443/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-name="Nickelodeon (576p)" group-title="Kids",Nickelodeon (576p)
+http://tvsen7.aynascope.net/nicklodean/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-name="Nickelodeon CIS (1080p)" group-title="Kids",Nickelodeon CIS (1080p)
+https://stream8.cinerama.uz/1500/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67f3eb800a1beb98767ca748/ colorLogoPNG_1749200817646.png" tvg-name="Nickelodeon Classics (720p)" group-title="Kids",Nickelodeon Classics (720p)
+https://jmp2.uk/plu-67f3eb800a1beb98767ca748.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/ Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png" tvg-name="Nickelodeon Junior (1080p)" group-title="Kids",Nickelodeon Junior (1080p)
+http://151.80.18.177:86/Nickelodeon_Junior/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f0d668b872e4400073acc68/ colorLogoPNG_1750753617970.png" tvg-name="Nickelodeon Teen (720p)" group-title="Kids",Nickelodeon Teen (720p)
+https://jmp2.uk/plu-5f0d668b872e4400073acc68.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5ede448d3d50590007a4419e/ colorLogoPNG_1750753703285.png" tvg-name="Nickelodeon Toons (720p)" group-title="Kids",Nickelodeon Toons (720p)
+https://jmp2.uk/plu-5ede448d3d50590007a4419e.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/ Nicktoons_UK_Logo_2014.png" tvg-name="Nicktoons" group-title="Kids",Nicktoons
+http://88.212.15.19/live/test_nicktoons/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/ Nicktoons_UK_Logo_2014.png" tvg-name="Nicktoons" group-title="Kids",Nicktoons
+http://193.24.244.60:1001/udp/239.254.5.227:6060
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/ Nicktoons_UK_Logo_2014.png" tvg-name="Nicktoons CIS (1080p)" group-title="Kids",Nicktoons CIS (1080p)
+https://stream8.cinerama.uz/1502/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xIATe2T.png" tvg-name="NRK Super (1080i) [Geo-blocked]" group-title="Kids",NRK Super (1080i) [Geo-blocked]
+https://nrk-live-no.akamaized.net/nrksuper/muxed.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pDc665V.png" tvg-name="O! (576p)" group-title="Kids",O! (576p)
+http://stream.mcquack.net/60/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WAcxCJr.png" tvg-name="OF-TV Offenbach (720p)" group-title="General",OF-TV Offenbach (720p)
+https://5864df9ceac85.streamlock.net/germanpictures-live/_definst_/mp4:streamschedule/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://xml-epgservice.cdnvideo.ru/EPGService/hs/xmldata/852f4b92-cae5-463e-aad6-cd8844c5a49/logo/8986.png" tvg-name="Okko Futbol (1080p)" group-title="Sports",Okko Futbol (1080p)
+http://stream.mcquack.net/491/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/kQq5DMU.png" tvg-name="Okko Prajm Sport (1080p)" group-title="Sports",Okko Prajm Sport (1080p)
+http://stream.mcquack.net/493/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SYOaOQc.png" tvg-name="Okko Sport (1080p)" group-title="Sports",Okko Sport (1080p)
+http://stream.mcquack.net/492/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/wPQVVtj.png" tvg-name="Olympics Channel (1080p) [Geo-blocked]" group-title="Sports",Olympics Channel (1080p) [Geo-blocked]
+https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_1.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Zxuah2b.png" tvg-name="ORF Kids (720p)" group-title="Kids",ORF Kids (720p)
+https://web12.mdn.ors.at/orf/web12/qxa/manifest.mpd
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png" tvg-name="PFL MMA (720p)" group-title="Sports",PFL MMA (720p)
+https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/b6xupqO.png" tvg-name="Pingviin (576p)" group-title="Animation;Kids",Pingviin (576p)
+https://void.greenhosting.ru/PingviinEE_Mpeg4/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ECro8Ah.png" tvg-name="Pixel TV (720p)" group-title="Kids",Pixel TV (720p)
+https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/S4jM2WXk/pixeltv.png" tvg-name="Pixel.tv (720p)" group-title="Animation;Kids",Pixel.tv (720p)
+https://jmp2.uk/plu-66bb374ba4ee27000841a62c.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/608181d420fc8500075f612a/ colorLogoPNG_1747395463053.png" tvg-name="Pluto TV Anime" group-title="Animation",Pluto TV Anime
+https://jmp2.uk/plu-608181d420fc8500075f612a.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/608181d420fc8500075f612a/ colorLogoPNG_1747395463053.png" tvg-name="Pluto TV Anime" group-title="Animation",Pluto TV Anime
+https://jmp2.uk/plu-608035b8d8705f0007260287.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/608181d420fc8500075f612a/ colorLogoPNG_1747395463053.png" tvg-name="Pluto TV Anime" group-title="Animation",Pluto TV Anime
+https://jmp2.uk/plu-65b90daed77d450008a43345.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/691b3669c48674840c3b832a/ colorLogoPNG_1778491402325.png" tvg-name="Pluto TV ANIME GO!" group-title="Entertainment",Pluto TV ANIME GO!
+https://jmp2.uk/plu-691b3669c48674840c3b832a.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1ac2591dd8880007bb7d6d/ colorLogoPNG_1733440545178.png" tvg-name="Pluto TV Cine Acción" group-title="Movies",Pluto TV Cine Acción
+https://jmp2.uk/plu-5f1ac2591dd8880007bb7d6d.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/ colorLogoPNG_1769092378955.png" tvg-name="Pluto TV Cine Comedia" group-title="Movies",Pluto TV Cine Comedia
+https://jmp2.uk/plu-5f1ac8099c49f600076579b2.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1ac947dcd00d0007937c08/ colorLogoPNG.png" tvg-name="Pluto TV Cine Drama" group-title="Movies",Pluto TV Cine Drama
+https://jmp2.uk/plu-5f1ac947dcd00d0007937c08.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1ac1f1b66c76000790ef27/ colorLogoPNG.png" tvg-name="Pluto TV Cine Estelar" group-title="Movies",Pluto TV Cine Estelar
+https://jmp2.uk/plu-5f1ac1f1b66c76000790ef27.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1ac9a2d3611d0007a844bb/ colorLogoPNG_1747044085204.png" tvg-name="Pluto TV Cine Romántico" group-title="Movies",Pluto TV Cine Romántico
+https://jmp2.uk/plu-5f1ac9a2d3611d0007a844bb.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1acdaa8ba90f0007d5e760/ colorLogoPNG.png" tvg-name="Pluto TV Cocina" group-title="Cooking;Lifestyle",Pluto TV Cocina
+https://jmp2.uk/plu-5f1acdaa8ba90f0007d5e760.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1abce155a03d0007718834/ colorLogoPNG.png" tvg-name="Pluto TV Comedia made in Spain" group-title="Comedy",Pluto TV Comedia made in Spain
+https://jmp2.uk/plu-5f1abce155a03d0007718834.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5c363c2411c5ca053f198f97/ colorLogoPNG.png" tvg-name="Pluto TV Comedy Movies" group-title="Comedy;Movies",Pluto TV Comedy Movies
+https://jmp2.uk/plu-5c363c2411c5ca053f198f97.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d4ae94ef1a1bbb350ca41bb/ colorLogoPNG.png" tvg-name="Pluto TV Conspiracy" group-title="Documentary",Pluto TV Conspiracy
+https://jmp2.uk/plu-5d4ae94ef1a1bbb350ca41bb.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68ada46d5190a45dc9c45af1/ colorLogoPNG_1773754781519.png" tvg-name="Pluto TV Ferne Galaxien" group-title="Movies",Pluto TV Ferne Galaxien
+https://jmp2.uk/plu-68ada46d5190a45dc9c45af1.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/619e1874e0d3a7000729a036/ colorLogoPNG.png" tvg-name="Pluto TV Fishing" group-title="Outdoor;Sports",Pluto TV Fishing
+https://jmp2.uk/plu-619e1874e0d3a7000729a036.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68dfa3e2cc3c6cd904052c41/ colorLogoPNG_1761838923264.png" tvg-name="Pluto TV Handboll Highlights" group-title="Sports",Pluto TV Handboll Highlights
+https://jmp2.uk/plu-68dfa3e2cc3c6cd904052c41.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/686faf533ffa5e0c912688e7/ colorLogoPNG_1762169254016.png" tvg-name="Pluto TV Handboll Live" group-title="Sports",Pluto TV Handboll Live
+https://jmp2.uk/plu-686faf533ffa5e0c912688e7.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/611e771e2f5f180007002224/ colorLogoPNG.png" tvg-name="Pluto TV Histoire (720p)" group-title="Documentary",Pluto TV Histoire (720p)
+https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68dfa431cc3c6cd904053100/ colorLogoPNG_1761838112979.png" tvg-name="Pluto TV Håndbold Highlights" group-title="Sports",Pluto TV Håndbold Highlights
+https://jmp2.uk/plu-68dfa431cc3c6cd904053100.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6618f54baec96800081525ec/ colorLogoPNG_1762173655031.png" tvg-name="Pluto TV Håndbold Live" group-title="Sports",Pluto TV Håndbold Live
+https://jmp2.uk/plu-6618f54baec96800081525ec.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1aa9bcd8160700076d45d1/ colorLogoPNG_1747402544424.png" tvg-name="Pluto TV Junior (720p)" group-title="Kids",Pluto TV Junior (720p)
+https://jmp2.uk/plu-5f1aa9bcd8160700076d45d1.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1aa9bcd8160700076d45d1/ colorLogoPNG_1747402544424.png" tvg-name="Pluto TV Junior (720p)" group-title="Kids",Pluto TV Junior (720p)
+https://jmp2.uk/plu-5f8ecb336537e8000764a17f.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/ colorLogoPNG_1748329348443.png" tvg-name="Pluto TV Juniorklubben (720p)" group-title="Kids",Pluto TV Juniorklubben (720p)
+https://jmp2.uk/plu-61c09a78bd194c0008decc28.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/ colorLogoPNG_1748329348443.png" tvg-name="Pluto TV Juniorklubben (720p)" group-title="Kids",Pluto TV Juniorklubben (720p)
+https://jmp2.uk/plu-61c1d459fbb4b50007d24647.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/ colorLogoPNG_1748329348443.png" tvg-name="Pluto TV Juniorklubben (720p)" group-title="Kids",Pluto TV Juniorklubben (720p)
+https://jmp2.uk/plu-61c0b7eb8929e40007ff5125.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1aab1d29b39600073e243f/ colorLogoPNG_1750751398943.png" tvg-name="Pluto TV Kids" group-title="Kids",Pluto TV Kids
+https://jmp2.uk/plu-5ad8d54be738977e2c310940.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/609e7e423e9173000706a681/ colorLogoPNG_1750147033956.png" tvg-name="Pluto TV Kids Classics (720p)" group-title="Kids",Pluto TV Kids Classics (720p)
+https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/609e7e423e9173000706a681/ colorLogoPNG_1750147033956.png" tvg-name="Pluto TV Kids Classics (720p)" group-title="Kids",Pluto TV Kids Classics (720p)
+https://jmp2.uk/plu-654a58dbf9cc82000868f0fb.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/611e6ddc7fcd580007d1eb5f/ colorLogoPNG_1748852055317.png" tvg-name="Pluto TV Kids Club" group-title="Kids",Pluto TV Kids Club
+https://jmp2.uk/plu-611e6ddc7fcd580007d1eb5f.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1aab1d29b39600073e243f/ colorLogoPNG_1750751398943.png" tvg-name="Pluto TV Kids Spain (720p)" group-title="Kids",Pluto TV Kids Spain (720p)
+https://jmp2.uk/plu-5f1aab1d29b39600073e243f.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67f508992ebe80e2929b5c98/ colorLogoPNG_1748955041610.png" tvg-name="Pluto TV Klassiske tegnefilm (720p)" group-title="Kids",Pluto TV Klassiske tegnefilm (720p)
+https://jmp2.uk/plu-67f508992ebe80e2929b5c98.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67f508f68ddd60c57dc44766/ colorLogoPNG_1748955225113.png" tvg-name="Pluto TV Klassiske tegnefilmer (720p)" group-title="Kids",Pluto TV Klassiske tegnefilmer (720p)
+https://jmp2.uk/plu-67f508f68ddd60c57dc44766.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/617aad99b68ef100072608cd/ colorLogoPNG.png" tvg-name="Pluto TV Mystery" group-title="Documentary",Pluto TV Mystery
+https://jmp2.uk/plu-617aad99b68ef100072608cd.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67ebc1b6432a0e406f141341/ colorLogoPNG.png" tvg-name="Pluto TV Reality" group-title="Entertainment",Pluto TV Reality
+https://jmp2.uk/plu-6092544e7639460007d4835e.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67ebc1b6432a0e406f141341/ colorLogoPNG.png" tvg-name="Pluto TV Reality" group-title="Entertainment",Pluto TV Reality
+https://jmp2.uk/plu-5bd8186d53ed2c6334ea0855.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/ colorLogoPNG.png" tvg-name="Pluto TV Retro Toons" group-title="Animation;Kids",Pluto TV Retro Toons
+https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/ colorLogoPNG.png" tvg-name="Pluto TV Retro Toons" group-title="Animation;Kids",Pluto TV Retro Toons
+https://jmp2.uk/plu-5c5c2b9d8002db3c3e0b1c6d.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1ac8f49205650007bc15f1/ colorLogoPNG.png" tvg-name="Pluto TV Series" group-title="Series",Pluto TV Series
+https://jmp2.uk/plu-5f1ac8f49205650007bc15f1.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/ colorLogoPNG_1760517341343.png" tvg-name="Pluto TV Snooker 900 (720p)" group-title="Sports",Pluto TV Snooker 900 (720p)
+https://jmp2.uk/plu-68ac5543a1ac0c90f2c8943e.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/ colorLogoPNG_1760517341343.png" tvg-name="Pluto TV Snooker 900 (720p)" group-title="Sports",Pluto TV Snooker 900 (720p)
+https://jmp2.uk/plu-69148c470155f9b136b5d856.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/ colorLogoPNG_1760517341343.png" tvg-name="Pluto TV Snooker 900 (720p)" group-title="Sports",Pluto TV Snooker 900 (720p)
+https://jmp2.uk/plu-66fd35e44ca31f0008060b77.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/ colorLogoPNG_1760517341343.png" tvg-name="Pluto TV Snooker 900 (720p)" group-title="Sports",Pluto TV Snooker 900 (720p)
+https://jmp2.uk/plu-655b7cbb2c46f300086f0afa.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/ colorLogoPNG_1760517341343.png" tvg-name="Pluto TV Snooker 900 (720p)" group-title="Sports",Pluto TV Snooker 900 (720p)
+https://jmp2.uk/plu-69148c76e9dec35c9269a16c.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/ colorLogoPNG_1760517341343.png" tvg-name="Pluto TV Snooker 900 (720p)" group-title="Sports",Pluto TV Snooker 900 (720p)
+https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/ colorLogoPNG_1760517341343.png" tvg-name="Pluto TV Snooker 900 (720p)" group-title="Sports",Pluto TV Snooker 900 (720p)
+https://jmp2.uk/plu-68ac55fe3efb41cd979a6877.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/ colorLogoPNG_1760517341343.png" tvg-name="Pluto TV Snooker 900 (720p)" group-title="Sports",Pluto TV Snooker 900 (720p)
+https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/608030eff4b6f70007e1684c/ colorLogoPNG_1746816937164.png" tvg-name="Pluto TV Sport" group-title="Sports",Pluto TV Sport
+https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6357f3de3643ba0007bc0b50/ colorLogoPNG_1746816938506.png" tvg-name="Pluto TV Sport" group-title="Sports",Pluto TV Sport
+https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6357f3de3643ba0007bc0b50/ colorLogoPNG_1746816938506.png" tvg-name="Pluto TV Sport" group-title="Sports",Pluto TV Sport
+https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6357f3de3643ba0007bc0b50/ colorLogoPNG_1746816938506.png" tvg-name="Pluto TV Sport" group-title="Sports",Pluto TV Sport
+https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/652557d93fd33c000802f995/ colorLogoPNG_1733440546104.png" tvg-name="Pluto TV Super Kids" group-title="Kids",Pluto TV Super Kids
+https://jmp2.uk/plu-652557d93fd33c000802f995.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67f5095a3481170e6843d95d/ colorLogoPNG_1748955339418.png" tvg-name="Pluto TV Tecknade klassiker (720p)" group-title="Kids",Pluto TV Tecknade klassiker (720p)
+https://jmp2.uk/plu-67f5095a3481170e6843d95d.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c0b6f028e94c000782684a/ colorLogoPNG_1749627909756.png" tvg-name="Pluto TV Tecknat (720p)" group-title="Kids",Pluto TV Tecknat (720p)
+https://jmp2.uk/plu-61c0b6f028e94c000782684a.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/ colorLogoPNG_1761820520562.png" tvg-name="Pluto TV Teen (720p)" group-title="Kids",Pluto TV Teen (720p)
+https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/ colorLogoPNG_1761820520562.png" tvg-name="Pluto TV Teen (720p)" group-title="Kids",Pluto TV Teen (720p)
+https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/ colorLogoPNG_1761820520562.png" tvg-name="Pluto TV Teen (720p)" group-title="Kids",Pluto TV Teen (720p)
+https://jmp2.uk/plu-63eb573ba99571000897135b.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c09938e0d3a700072b68b1/ colorLogoPNG_1749627293329.png" tvg-name="Pluto TV Tegnefilm (720p)" group-title="Kids",Pluto TV Tegnefilm (720p)
+https://jmp2.uk/plu-61c09938e0d3a700072b68b1.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c09938e0d3a700072b68b1/ colorLogoPNG_1749627293329.png" tvg-name="Pluto TV Tegnefilm (720p)" group-title="Kids",Pluto TV Tegnefilm (720p)
+https://jmp2.uk/plu-61c1e914bf8c520007a93ff1.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1ac8a87cd38d000745d7cf/ colorLogoPNG.png" tvg-name="Pluto TV Thrillers" group-title="Movies",Pluto TV Thrillers
+https://jmp2.uk/plu-5f1ac8a87cd38d000745d7cf.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1ac8a87cd38d000745d7cf/ colorLogoPNG.png" tvg-name="Pluto TV Thrillers" group-title="Movies",Pluto TV Thrillers
+https://jmp2.uk/plu-5dbfedccc563080009b60f4a.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6880aa28164eb4890282e803/ colorLogoPNG_1760522020317.png" tvg-name="Pluto TV Toons (720p)" group-title="Kids",Pluto TV Toons (720p)
+https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/ colorLogoPNG_1748270797322.png" tvg-name="Pluto TV Ungdomsserier (720p)" group-title="Kids",Pluto TV Ungdomsserier (720p)
+https://jmp2.uk/plu-67f3fb1cdea1c5e0d588ac1b.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/ colorLogoPNG_1748270797322.png" tvg-name="Pluto TV Ungdomsserier (720p)" group-title="Kids",Pluto TV Ungdomsserier (720p)
+https://jmp2.uk/plu-67f3fb7d07d2ba4121bd0c8b.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/ colorLogoPNG_1748270797322.png" tvg-name="Pluto TV Ungdomsserier (720p)" group-title="Kids",Pluto TV Ungdomsserier (720p)
+https://jmp2.uk/plu-67f3fc1707d2ba4121bd34a8.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/ colorLogoPNG_1732030684562.png" tvg-name="Pluto TV Western" group-title="Movies",Pluto TV Western
+https://jmp2.uk/plu-630dd3b2605f140007e002f5.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/ colorLogoPNG_1732030684562.png" tvg-name="Pluto TV Western" group-title="Movies",Pluto TV Western
+https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/ colorLogoPNG_1732030684562.png" tvg-name="Pluto TV Western" group-title="Movies",Pluto TV Western
+https://jmp2.uk/plu-62e7fb67478a5b0007e6c50c.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GEbRABE.png" tvg-name="Pokémon" group-title="Animation;Kids",Pokémon
+https://jmp2.uk/plu-6683cd71a1d7ad000866ec6a.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/ Polsat_Sport_1_2024.svg/500px-Polsat_Sport_1_2024.svg.png" tvg-name="Polsat Sport 1 (1080p) [Geo-blocked]" group-title="Undefined",Polsat Sport 1 (1080p) [Geo-blocked]
+http://cdn-s-lb2.pluscdn.pl/lv/1544303/939/dash/7f74b079/live.mpd
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hy1SKE0.png" tvg-name="Polsat Sport Premium 1 (1080p) [Not 24/7]" group-title="Sports",Polsat Sport Premium 1 (1080p) [Not 24/7]
+http://88b9da48.kazmazpaz.ru/iptv/XVU58NBPX2LUMP/7304/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/myyWeXY.png" tvg-name="Polsat Sport Premium 2 (1080p) [Not 24/7]" group-title="Sports",Polsat Sport Premium 2 (1080p) [Not 24/7]
+http://88b9da48.kazmazpaz.ru/iptv/XVU58NBPX2LUMP/7305/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GdSotmS.png" tvg-name="Pop Up (1080p) [Geo-blocked]" group-title="Kids",Pop Up (1080p) [Geo-blocked]
+https://amg01753-amg01753c9-samsung-gb-8005.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeuk-popup-samsunggb/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UDJ0P5Q.png" tvg-name="QazSport (1080p)" group-title="Sports",QazSport (1080p)
+http://stream.mcquack.net/72/index.m3u8
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/ dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png" tvg-name="RACER International (1080p)" group-title="Sports",RACER International (1080p)
+https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg" tvg-name="Racer Network (1080p)" group-title="Sports",Racer Network (1080p)
+https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CurtYvn.png" tvg-name="Racer Select (1080p)" group-title="Sports",Racer Select (1080p)
+https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Oe6F1nL.png" tvg-name="Rádio Sines (720p) [Geo-blocked]" group-title="General",Rádio Sines (720p) [Geo-blocked]
+https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/B5FA62o.png" tvg-name="Radost Moya (576p)" group-title="Kids",Radost Moya (576p)
+http://31.148.48.15/Radost_moya/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5pMo7dL.png" tvg-name="Real Madrid TV (726p)" group-title="Sports",Real Madrid TV (726p)
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5pMo7dL.png" tvg-name="Real Madrid TV English" group-title="Sports",Real Madrid TV English
+http://88.212.15.19/live/real_madrid_tv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BaEyZto.png" tvg-name="Realitatea Sportiva (720p)" group-title="Sports",Realitatea Sportiva (720p)
+https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/ colorLogoPNG.png" tvg-name="Red Bull TV (1080p)" group-title="Outdoor;Sports",Red Bull TV (1080p)
+https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/ colorLogoPNG.png" tvg-name="Red Bull TV (1080p)" group-title="Outdoor;Sports",Red Bull TV (1080p)
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/ colorLogoPNG.png" tvg-name="Red Bull TV DE (1080p)" group-title="Outdoor;Sports",Red Bull TV DE (1080p)
+https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-582-WORBDACHDEFAST-WHALETVPLUS/582/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/ colorLogoPNG.png" tvg-name="Red Bull TV ES (1080p)" group-title="Outdoor;Sports",Red Bull TV ES (1080p)
+https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/ colorLogoPNG.png" tvg-name="Red Bull TV UK (1080p)" group-title="Outdoor;Sports",Red Bull TV UK (1080p)
+https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4wMZ8Em.png" tvg-name="RiC (1080p)" group-title="Family;Kids",RiC (1080p)
+https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/J6NKXyJ.png" tvg-name="RTSH Sport (1080p)" group-title="Sports",RTSH Sport (1080p)
+http://178.33.11.6:8696/live/rtshsport/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YOlwudm.png" tvg-name="RTV38 (576p)" group-title="General",RTV38 (576p)
+https://845d8509d2cb4f249dd0b2ae5755b6c2.msvdn.net/rtv38/rtv38_live_main/mainabr/rtv38_live_main/main_576/chunks_dvr.m3u8
+#EXTINF:-1 tvg-logo="https://rutvkids.ru/assets/logo_rutv_kids-Bn4u0Blf.png" tvg-name="RU.TV Kids (720p)" group-title="Kids",RU.TV Kids (720p)
+https://rutvkids.ru/live/efir/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/610c09219fc0430007a3fce6/ colorLogoPNG.png" tvg-name="Rugrats" group-title="Kids",Rugrats
+https://jmp2.uk/plu-610c09219fc0430007a3fce6.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/acrU2IE.png" tvg-name="Ryzhiy (576i)" group-title="Kids",Ryzhiy (576i)
+https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a9/ S_Sport_logo1.png" tvg-name="S Sport (720p)" group-title="Sports",S Sport (720p)
+https://corestream.siteyaptim.live/s-sport/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2jIItAy.png" tvg-name="S Sport 2 (720p)" group-title="Sports",S Sport 2 (720p)
+https://corestream.siteyaptim.live/s-sport2/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9Pf1we6.png" tvg-name="Samiaki TV (540p) [Not 24/7]" group-title="Undefined",Samiaki TV (540p) [Not 24/7]
+http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PGm944g.png" tvg-name="San Marino RTV Sport (720p)" group-title="Sports",San Marino RTV Sport (720p)
+https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/M0ik0i2.png" tvg-name="Sat 7 Kids (1080p)" group-title="Kids;Religious",Sat 7 Kids (1080p)
+https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/S6qgwLG.png" tvg-name="SKI TV (1080p) [Not 24/7]" group-title="Sports",SKI TV (1080p) [Not 24/7]
+https://d2xeo83q8fcni6.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/SkiTV-SportsTribal/193.m3u8
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/ 512/512/skychb1302.png" tvg-name="Sky Sports Cricket HD (1080p)" group-title="Sports",Sky Sports Cricket HD (1080p)
+https://xemzi.short.gy/2000006
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/ 512/512/skychb1306.png" tvg-name="Sky Sports F1 (1080p)" group-title="Sports",Sky Sports F1 (1080p)
+https://xemzi.short.gy/2000005
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/ 512/512/skychb3838.png" tvg-name="Sky Sports Football (1080p)" group-title="Sports",Sky Sports Football (1080p)
+https://xemzi.short.gy/2000003
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/ 512/512/skychb1322.png" tvg-name="Sky Sports Golf HD (1080p)" group-title="Sports",Sky Sports Golf HD (1080p)
+https://xemzi.short.gy/2000009
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/ 512/512/skychb1301.png" tvg-name="Sky Sports Main Event HD (1080p)" group-title="Sports",Sky Sports Main Event HD (1080p)
+https://xemzi.short.gy/2000001
+#EXTINF:-1 tvg-logo="https://static.tildacdn.com/tild3936-3138-4234-b536-326531343933/-_13x.png" tvg-name="Smile TV (720p)" group-title="Kids",Smile TV (720p)
+https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1hsNeTa.png" tvg-name="Smotrim 100% Detskoe (720p)" group-title="Kids",Smotrim 100% Detskoe (720p)
+https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HCefxaK.png" tvg-name="Solnce (576p)" group-title="Animation;Kids",Solnce (576p)
+http://31.148.48.15/Solnce/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9SD40uH.png" tvg-name="SOS Kanal Plus (720p)" group-title="Sports",SOS Kanal Plus (720p)
+https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/664f132c8ea5560008ce4d86/ colorLogoPNG.png" tvg-name="South Park Rockin' Out" group-title="Animation;Comedy",South Park Rockin' Out
+https://jmp2.uk/plu-664f132c8ea5560008ce4d86.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/664f132c8ea5560008ce4d86/ colorLogoPNG.png" tvg-name="South Park Rockin' Out" group-title="Animation;Comedy",South Park Rockin' Out
+https://jmp2.uk/plu-664f1370f78a8500092df452.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/664f132c8ea5560008ce4d86/ colorLogoPNG.png" tvg-name="South Park Rockin' Out" group-title="Animation;Comedy",South Park Rockin' Out
+https://jmp2.uk/plu-664f13aff9992200084a3532.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d00e8adaab96b5635b2a005/ colorLogoPNG.png" tvg-name="SpongeBob Schwammkopf (720p)" group-title="Kids",SpongeBob Schwammkopf (720p)
+https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8
+#EXTINF:-1 tvg-logo="https://www.beltelecom.by/sites/default/files/styles/200200/public/tv-channels/2025-10/sporttv.png" tvg-name="Sport TV (1080p)" group-title="Sports",Sport TV (1080p)
+http://178.124.179.122:8080/SportTV/mpegts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0CJGGgd.png" tvg-name="Sportitalia (1080p)" group-title="Sports",Sportitalia (1080p)
+https://edge-001.streamup.eu/sportitalia/sihd_abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RSwnoLn.png" tvg-name="Sportitalia 24 (720p) [Geo-blocked]" group-title="Sports",Sportitalia 24 (720p) [Geo-blocked]
+https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:silive24.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-name="Sportitalia Motori (720p) [Geo-blocked]" group-title="Sports",Sportitalia Motori (720p) [Geo-blocked]
+https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-name="Sportitalia Solocalcio (1080p)" group-title="Sports",Sportitalia Solocalcio (1080p)
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ujS6mMo.png" tvg-name="Sportivnyy (1080p)" group-title="Sports",Sportivnyy (1080p)
+https://live-3.otcnet.ru/sportivny/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Wz5bQKx.jpeg" tvg-name="Sporty TV" group-title="Sports",Sporty TV
+https://dash2.antik.sk/live/sporty_tv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bVQBF6R.png" tvg-name="Strongman (720p)" group-title="Sports",Strongman (720p)
+https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bVQBF6R.png" tvg-name="Strongman Champions League (720p)" group-title="Sports",Strongman Champions League (720p)
+https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/ artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" tvg-name="Strongman Champions League (720p)" group-title="Sports",Strongman Champions League (720p)
+https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/o9kLpAL.png" tvg-name="STS kids (1080p)" group-title="Kids",STS kids (1080p)
+http://31.148.48.15/STS_Kids_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/ Super%21_logo_2021.svg/960px-Super%21_logo_2021.svg.png" tvg-name="Super!" group-title="Kids",Super!
+https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IWcQfF2.png" tvg-name="Super! iCarly" group-title="Kids",Super! iCarly
+https://jmp2.uk/plu-609401db8cf51c00084b592e.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2FfREQE.png" tvg-name="Super! Pop" group-title="Kids",Super! Pop
+https://jmp2.uk/plu-6093f7b5bb49b90007cecaad.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/65wxNn4.png" tvg-name="Super! SpongeBob (720p)" group-title="Kids",Super! SpongeBob (720p)
+https://jmp2.uk/plu-6093f9281db477000759fce0.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/c0zZUR1.png" tvg-name="SuperGeroi (1080p)" group-title="Kids",SuperGeroi (1080p)
+http://31.148.48.15/Malish_TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/6/6a/SuperTennis_-_Logo_2016.svg/960px-SuperTennis_-_Logo_2016.svg.png" tvg-name="SuperTennis (1080p)" group-title="Sports",SuperTennis (1080p)
+https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c0ba0816e2fd00086cb6b1/ colorLogoPNG.png" tvg-name="SvampBob Fyrkant (720p)" group-title="Kids",SvampBob Fyrkant (720p)
+https://jmp2.uk/plu-61c0ba0816e2fd00086cb6b1.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c09ac98a80a4000703f992/ colorLogoPNG.png" tvg-name="SvampeBob Firkant (720p)" group-title="Kids",SvampeBob Firkant (720p)
+https://jmp2.uk/plu-61c09ac98a80a4000703f992.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c09ac98a80a4000703f992/ colorLogoPNG.png" tvg-name="SvampeBob Firkant (720p)" group-title="Kids",SvampeBob Firkant (720p)
+https://jmp2.uk/plu-61c1d59a244e500007581861.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61f128f68a1dfc00086470af/ colorLogoPNG.png" tvg-name="Svenska Truckers" group-title="Entertainment",Svenska Truckers
+https://jmp2.uk/plu-61f128f68a1dfc00086470af.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61f128f68a1dfc00086470af/ colorLogoPNG.png" tvg-name="Svenske Truckers" group-title="Entertainment",Svenske Truckers
+https://jmp2.uk/plu-645cc855e1979c000875ee47.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/j6KusQX.png" tvg-name="SVT1 (1080p) [Geo-blocked]" group-title="Undefined",SVT1 (1080p) [Geo-blocked]
+https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLang=1&format=hls
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pGWvCxp.png" tvg-name="SVT2 (1080p) [Geo-blocked]" group-title="Undefined",SVT2 (1080p) [Geo-blocked]
+https://svt-live-channel.akamaized.net/l6/se/svt2/master-fmp4.m3u8?defaultSubLang=1&format=hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/ SX3_logo.svg/960px-SX3_logo.svg.png" tvg-name="SX3 (1080p) [Geo-blocked]" group-title="Animation;Kids;Public",SX3 (1080p) [Geo-blocked]
+https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9d/Talksport_logo.png" tvg-name="talkSPORT (1080p)" group-title="Sports",talkSPORT (1080p)
+https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62619405c733e8000732d1fe/ colorLogoPNG.png" tvg-name="Teenage Mutant Ninja Turtles (720p)" group-title="Animation;Kids",Teenage Mutant Ninja Turtles (720p)
+https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0jxLdjnY/TDP.png" tvg-name="Teledeporte (720p) [Geo-blocked]" group-title="Sports",Teledeporte (720p) [Geo-blocked]
+https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/J9iWjWL.png" tvg-name="Teletubbies (720p)" group-title="Kids",Teletubbies (720p)
+https://dv8lsrd8fecw9.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images? q=tbn:ANd9GcTpbjHW_j4DfsuAn4278ebtzhibMvY7KSOyow&s" tvg-name="The Cycling Channel" group-title="Sports",The Cycling Channel
+https://cyclingtv.playout.vju.tv/cyclingtv/main.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QCOUJ30.png" tvg-name="TiJi (576p)" group-title="Kids",TiJi (576p)
+http://stream.mcquack.net/111/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zCTf71x.png" tvg-name="Tiny Pop (1080p)" group-title="Kids",Tiny Pop (1080p)
+https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zCTf71x.png" tvg-name="Tiny Pop +1 (576p)" group-title="Kids",Tiny Pop +1 (576p)
+http://92.114.85.72:8000/play/a08p
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" tvg-name="TJK TV (1080p)" group-title="Sports",TJK TV (1080p)
+https://tjktv-live.tjk.org/tjktv.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" tvg-name="TJK TV 2 (1080p) [Not 24/7]" group-title="Sports",TJK TV 2 (1080p) [Not 24/7]
+https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png" tvg-name="TNA Wrestling (720p)" group-title="Undefined",TNA Wrestling (720p)
+https://jmp2.uk/plu-59b722526996084038c01e1b.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/irTDbpn.png" tvg-name="TNT Kids (288p)" group-title="Kids",TNT Kids (288p)
+https://restreamer1.tnt.ba/hls/tntkids.m3u8
+#EXTINF:-1 tvg-logo="https://tooku.ru/wp-content/uploads/2024/11/tooku-kanal-logo.png" tvg-name="Tooku (1080p)" group-title="Animation;Kids",Tooku (1080p)
+http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f8ecc1b37867f00071469e9/ colorLogoPNG.png" tvg-name="Tortues Ninja TV (720p)" group-title="Kids",Tortues Ninja TV (720p)
+https://jmp2.uk/plu-5f8ecc1b37867f00071469e9.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d6792bd6be2998ad0ccce30/ colorLogoPNG.png" tvg-name="Totally Turtles" group-title="Kids",Totally Turtles
+https://jmp2.uk/plu-656ef4af4261ca00083c8f37.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d6792bd6be2998ad0ccce30/ colorLogoPNG.png" tvg-name="Totally Turtles (720p)" group-title="Kids",Totally Turtles (720p)
+https://jmp2.uk/plu-5d6792bd6be2998ad0ccce30.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c0bbd95df1da0007bed5a0/ colorLogoPNG.png" tvg-name="Totally Turtles (720p)" group-title="Kids",Totally Turtles (720p)
+https://jmp2.uk/plu-61c0bbd95df1da0007bed5a0.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c0bbd95df1da0007bed5a0/ colorLogoPNG.png" tvg-name="Totally Turtles (720p)" group-title="Kids",Totally Turtles (720p)
+https://jmp2.uk/plu-61c1da718a80a4000704013e.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c0bbd95df1da0007bed5a0/ colorLogoPNG.png" tvg-name="Totally Turtles (720p)" group-title="Kids",Totally Turtles (720p)
+https://jmp2.uk/plu-61c185e36faf920007f04b6e.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ELXmaqg.png" tvg-name="TR Sport (480p)" group-title="Sports",TR Sport (480p)
+https://livetr.teleromagna.it/mia/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" tvg-name="Trace Sport Stars (Australia) (1080p)" group-title="Sports",Trace Sport Stars (Australia) (1080p)
+https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" tvg-name="Trace Sport Stars Russia (720p)" group-title="Sports",Trace Sport Stars Russia (720p)
+https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" tvg-name="Trace Sport Stars SD" group-title="Sports",Trace Sport Stars SD
+https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/ TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" tvg-name="TRT Cocuk (1440p)" group-title="Kids",TRT Cocuk (1440p)
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8PmXz9t.png" tvg-name="TRT Diyanet Çocuk (720p)" group-title="Kids",TRT Diyanet Çocuk (720p)
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6tv0zxh.png" tvg-name="TRT Spor (720p)" group-title="Sports",TRT Spor (720p)
+https://corestream.siteyaptim.live/trt-spor/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/ TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" tvg-name="TRT Spor Yildiz (1440p) [Geo-blocked]" group-title="Sports",TRT Spor Yildiz (1440p) [Geo-blocked]
+https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
+#EXTINF:-1 tvg-logo="https://www.tv42.com.tr/logo.png" tvg-name="TV 42" group-title="Undefined",TV 42
+https://canli.tv42.com.tr/memfs/d936e417-c4bd-4d42-89a2-02f289892d1d.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/ Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" tvg-name="TV 8 (1080p)" group-title="General",TV 8 (1080p)
+https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GHNsctR.png" tvg-name="TV1000 (1080p)" group-title="Movies",TV1000 (1080p)
+http://176.61.157.250/TV1000/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/ TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0 %B8%D0%BD%D0%BE_2014.png/1280px-TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0 %B8%D0%BD%D0%BE_2014.png" tvg-name="TV1000 Russian Kino Global" group-title="Movies",TV1000 Russian Kino Global
+http://213.91.179.28:8000/play/a0bx
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/TV3.svg/ 960px-TV3.svg.png" tvg-name="TV3 (1080p) [Geo-blocked]" group-title="Undefined",TV3 (1080p) [Geo-blocked]
+https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ob9JJPU.png" tvg-name="TV38 Südost-Niedersachen (1080p)" group-title="Undefined",TV38 Südost-Niedersachen (1080p)
+https://h057.video-stream-hosting.de/tv38-live/_definst_/smil:livestream.smil/playlist.m3u8?ref=
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/ TV3CAT.svg/960px-TV3CAT.svg.png" tvg-name="TV3CAT (1080p) [Geo-blocked]" group-title="Undefined",TV3CAT (1080p) [Geo-blocked]
+https://directes3-tv-es.3catdirectes.cat/live-content/tvc-hls/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/X2yd0zL/logo-tv3v.jpg" tvg-name="TV3V (720p)" group-title="General",TV3V (720p)
+https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d4/TV4Polska.png" tvg-name="TV4 (1080p) [Geo-blocked]" group-title="Undefined",TV4 (1080p) [Geo-blocked]
+https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UpsQsbd.png" tvg-name="TV4 (720p)" group-title="Undefined",TV4 (720p)
+https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Rsn4oUh.png" tvg-name="TV8 [Not 24/7]" group-title="Documentary;News",TV8 [Not 24/7]
+http://315e5a5d.ottrast.com/iptv/8KSD5KFDXA6H88/2454/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YIreFti.png" tvg-name="TVMsport+ (1080p)" group-title="Sports",TVMsport+ (1080p)
+https://stream.smashmalta.com:25463/live/webplayer/livestream/29.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JUZDOCO.png" tvg-name="TVP Sport (1080p) [Not 24/7]" group-title="Sports",TVP Sport (1080p) [Not 24/7]
+http://88b9da48.kazmazpaz.ru/iptv/XVU58NBPX2LUMP/7280/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/ TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png" tvg-name="TVR Sport" group-title="General;Sports",TVR Sport
+https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://mt.media/upload/iblock/ 2b3/2b3cf99141bf7f99cda377eec62ec084.png" tvg-name="UDAR (1080p)" group-title="Sports",UDAR (1080p)
+http://5.188.159.128:8070/udar/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mf13haG.png" tvg-name="Usadba (576p)" group-title="Undefined",Usadba (576p)
+http://stream.mcquack.net/211/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jNJkLHl.png" tvg-name="V gostyakh u skazki (576p)" group-title="Kids",V gostyakh u skazki (576p)
+http://stream.mcquack.net/93/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/wCw8Pmz.png" tvg-name="V Sport Golf [Not 24/7]" group-title="Sports",V Sport Golf [Not 24/7]
+http://315e5a5d.ottrast.com/iptv/8XFKA8883W9M5K/12077/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/ Viaplay_TV_logo.svg" tvg-name="Viaplay TV (Finland) (720p) [Not 24/7]" group-title="Sports",Viaplay TV (Finland) (720p) [Not 24/7]
+https://live-fi.tvkaista.net/viaplay-tv/live.m3u8?hd=true
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZMsyjSr.png" tvg-name="viju TV1000 (576p)" group-title="Movies",viju TV1000 (576p)
+http://stream.mcquack.net/110/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TMmyuzh.png" tvg-name="viju TV1000 action (576p)" group-title="Movies",viju TV1000 action (576p)
+http://stream.mcquack.net/100/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Meak2y4.png" tvg-name="viju TV1000 Русское (576p)" group-title="Movies",viju TV1000 Русское (576p)
+http://31.148.48.15/TV1000_Russkoe_kino/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/fXESG0l.png" tvg-name="viju+ Sport (576p)" group-title="Sports",viju+ Sport (576p)
+http://stream.mcquack.net/333/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XoR9zLh.png" tvg-name="VITAL Drive" group-title="Sports",VITAL Drive
+https://autopilot.catcast.tv/content/37909/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vJZgpOb.png" tvg-name="We Sport TV" group-title="Sports",We Sport TV
+http://forever.megogo.xyz/iptv/QGB4M3H62GC7E3/2471/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lta5Mog.png" tvg-name="World of Freesports (1080p)" group-title="Sports",World of Freesports (1080p)
+https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/98kLMjj.png" tvg-name="World Poker Tour" group-title="Sports",World Poker Tour
+https://jmp2.uk/plu-5ad9b7aae738977e2c312132.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/98kLMjj.png" tvg-name="World Poker Tour (1080p)" group-title="Sports",World Poker Tour (1080p)
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102
+#EXTINF:-1 tvg-logo="https://i.imgur.com/98kLMjj.png" tvg-name="World Poker Tour (1080p)" group-title="Sports",World Poker Tour (1080p)
+https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.freeview.co.uk/sites/default/files/styles/255_wide/public/ 2019-12/yaas-logo250x144.png" tvg-name="YAAAS! (720p) [Geo-blocked]" group-title="Kids",YAAAS! (720p) [Geo-blocked]
+https://d3knqoaufvjug3.cloudfront.net/yas.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/ Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" tvg-name="Ziggo Sport 5 (1080p)" group-title="Sports",Ziggo Sport 5 (1080p)
+http://145.239.5.177/349/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ciTJrnl.png" tvg-name="Zoo Moo (Australia) (1080p)" group-title="Kids",Zoo Moo (Australia) (1080p)
+https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BKaEtqL.png" tvg-name="Астрахань.Ru Sport (720p)" group-title="Sports",Астрахань.Ru Sport (720p)
+https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NJsRFud.png" tvg-name="Беларусь 5 Интернет (1080p) [Not 24/7]" group-title="Sports",Беларусь 5 Интернет (1080p) [Not 24/7]
+https://edge59.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/R1UjyfX.png" tvg-name="Бокс ТВ (720p)" group-title="Sports",Бокс ТВ (720p)
+http://31.148.48.15/Boks_TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/udTzwzu.png" tvg-name="МАТЧ! Арена (720p)" group-title="Sports",МАТЧ! Арена (720p)
+http://31.148.48.15/Match_Arena_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5XWpF19.png" tvg-name="МАТЧ! Игра (720p)" group-title="Sports",МАТЧ! Игра (720p)
+http://31.148.48.15/Match_Igra_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xi351Fx.png" tvg-name="Мульт (1080p)" group-title="Kids",Мульт (1080p)
+http://31.148.48.15/Mult_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ccwijY0.png" tvg-name="Мультиландия (576p)" group-title="Kids",Мультиландия (576p)
+http://31.148.48.15/Multilandiya/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/abh8ZBA.png" tvg-name="Мультимания (576p)" group-title="Animation;Kids",Мультимания (576p)
+https://sirius.greenhosting.ru/MultimaniaRu/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hfXoJIY.png" tvg-name="Пингвин (720p)" group-title="Animation;Kids",Пингвин (720p)
+https://sirius.greenhosting.ru/PingvinRu/video.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lf1r9L6.png" tvg-name="РЖД ТВ (1080p) [Geo-blocked]" group-title="Undefined",РЖД ТВ (1080p) [Geo-blocked]
+http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hJK7mOW.png" tvg-name="Русский Экстрим (576p)" group-title="Sports",Русский Экстрим (576p)
+http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/L9jTieL.png" tvg-name="СТАРТ Триумф" group-title="Sports",СТАРТ Триумф
+https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Ia3acCB.png" tvg-name="Тамыр (Уфа) (576p)" group-title="Kids",Тамыр (Уфа) (576p)
+https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/D5ylCiX.png" tvg-name="УТРК Баластан (480p) [Not 24/7]" group-title="Kids",УТРК Баластан (480p) [Not 24/7]
+https://st2.mediabay.tv/KG_KTRK-Balastan/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ORCu0w0.png" tvg-name="УТРК Спорт (480p) [Not 24/7]" group-title="Sports",УТРК Спорт (480p) [Not 24/7]
+https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pEuaZVx.png" tvg-name="Футбол (720p)" group-title="Sports",Футбол (720p)
+http://31.148.48.15/Futbol_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qswtSWm/ 428598841-309456895457301-6206911287895397651-n-1.png" tvg-name="ЭлТР Билим Илим (480p) [Not 24/7]" group-title="Kids;Science",ЭлТР Билим Илим (480p) [Not 24/7]
+http://gohoski.fvds.ru:3000/mediabay/611/index.m3u8
